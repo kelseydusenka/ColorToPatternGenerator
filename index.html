@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <meta charset="utf-8" />
+  </head>
+  <body>
+    <main>
+      <div id="radioContainer">
+        
+        <div class = "radios" id="radioGrid">
+          <p>GRID</p>
+          <input
+            type="radio"
+            name="radioGrid"
+            value="on"
+            id="gridButtonOn"
+            onchange="checkOn()"
+            
+          />
+          <label for="gridButtonOn">on</label><br />
+          <input
+            type="radio"
+            name="radioGrid"
+            value="off"
+            id="gridButtonOff"
+            onchange="checkOff()"
+            checked
+          />
+          <label for="gridButtonOff">off</label><br />
+        </div>
+        
+        <div class = "radios" id = "radioColor">
+          <p>MODE</p>
+                    <input
+            type="radio"
+            name="radioMode"
+            value="bw"
+            id="modeButtonBW"
+            onchange="checkBW()"
+            checked
+          />
+          <label for="modeButtonBW">b&w</label><br />
+          <input
+            type="radio"
+            name="radioMode"
+            value="color"
+            id="modeButtonColor"
+            onchange="checkColor()"
+          />
+          <label for="modeButtonColor">color</label><br />
+        </div>
+        
+        
+                <div class = "radios" id = "radioColor">
+          <p>STYLE</p>
+                    <input
+            type="radio"
+            name="radioStyle"
+            value="lines"
+            id="styleButtonLines"
+            onchange="checkLines()"
+            checked
+          />
+          <label for="styleButtonLines">lines</label><br />
+          <input
+            type="radio"
+            name="radioStyle"
+            value="ellipse"
+            id="styleButtonEllipse"
+            onchange="checkEllipse()"
+          />
+          <label for="colorButtonColor">ellipse</label><br />
+        </div>
+      
+        
+
+        
+      </div>
+    </main>
+    <script src="sketch.js"></script>
+  </body>
+</html>
